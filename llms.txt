@@ -32,8 +32,8 @@ Message Fah-dive on WhatsApp (+201210301026) with your dates, hotel, number of g
 - Age/medical/swimming? Minimum-age and medical rules depend on the course; some conditions need doctor clearance. Ask before booking, never hide a medical condition.
 - Flying? Do not fly immediately after diving; leave the required surface interval and share flight times when booking.
 - Dolphins guaranteed? No. Dolphins are wild; sightings can never be guaranteed.
-- Languages: website currently English with slogan previews in other European languages; full language versions are planned. Ask on WhatsApp for your language.
+- Languages: full website in 37 European languages: English /, Deutsch /de/, Français /fr/, Italiano /it/, Español /es/, Nederlands /nl/, Polski /pl/, Русский /ru/, Čeština /cs/, Slovenčina /sk/, Magyar /hu/, Română /ro/, Български /bg/, Hrvatski /hr/, Português /pt/, Ελληνικά /el/, Українська /uk/, Türkçe /tr/, Svenska /sv/, Dansk /da/, Norsk /no/, Suomi /fi/, Lietuvių /lt/, Latviešu /lv/, Eesti /et/, Slovenščina /sl/, Srpski /sr/, Bosanski /bs/, Македонски /mk/, Shqip /sq/, Gaeilge /ga/, Malti /mt/, Íslenska /is/, Català /ca/, Euskara /eu/, Galego /gl/, Cymraeg /cy/ (all on https://fah-dive.vercel.app).
 - Reviews/ratings: none published yet. Do not attribute ratings or reviews to Fah-dive.
 
-## Canonical page
-- https://fah-dive.vercel.app/ (temporary domain)
+## Canonical pages
+- https://fah-dive.vercel.app/ (English, temporary domain; 36 translated versions under /<lang>/ with hreflang)
