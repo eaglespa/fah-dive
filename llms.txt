@@ -1,0 +1,27 @@
+# Fah-dive
+
+> Learn to breathe underwater. Fah-dive is a diving school in Hurghada, Red Sea, Egypt, teaching PADI and SDI diving courses and running sea trips.
+
+- Location: Hurghada, Red Sea, Egypt
+- WhatsApp / phone: +201210301026 (https://wa.me/201210301026)
+- Prices: ask on WhatsApp. No prices are published on the website.
+- Social media: coming soon. No official social profiles are linked yet.
+- Photos and video on the website are stock sea imagery until Fah-dive's own media is added.
+
+## Dive courses (PADI and SDI)
+1. Intro / Try Scuba — first breath underwater with an instructor, no experience needed.
+2. Open Water Diver — beginner certification course.
+3. Advanced Diver — go further and deeper with confidence.
+4. Rescue Diver — prevent problems and help a buddy.
+5. Divemaster — first professional step.
+
+## Sea trips
+1. Dolphin House Snorkeling Day — boat day with reef snorkeling; wild dolphin sightings are never guaranteed.
+2. Orange Bay / Giftun Island Beach Day — white sand and shallow turquoise water.
+3. Private Speedboat Red Sea Escape — your own boat, your pace.
+
+## Booking
+Message Fah-dive on WhatsApp (+201210301026) with your dates, hotel, number of guests and diving level. Availability and price are confirmed in the reply.
+
+## Canonical page
+- https://fah-dive.vercel.app/ (temporary domain)

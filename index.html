@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Fah-dive Hurghada — Learn to Breathe Underwater | PADI &amp; SDI Diving Courses and Sea Trips, Red Sea Egypt</title>
+<meta name="description" content="Fah-dive is a diving school in Hurghada, Red Sea, Egypt. PADI and SDI diving courses from first try dive to Divemaster, plus Dolphin House, Orange Bay and private speedboat sea trips. Ask prices and book on WhatsApp +20 121 030 1026.">
+<meta property="og:title" content="Fah-dive Hurghada — Learn to breathe underwater">
+<meta property="og:description" content="PADI &amp; SDI diving courses and Red Sea trips in Hurghada, Egypt. Book on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://fah-dive.vercel.app/assets/img-b998d96e28.webp">
+<link rel="canonical" href="https://fah-dive.vercel.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Fah-dive","slogan":"Learn to breathe underwater","description":"Diving courses (PADI and SDI) and sea trips in Hurghada, Red Sea, Egypt.","telephone":"+201210301026","address":{"@type":"PostalAddress","addressLocality":"Hurghada","addressRegion":"Red Sea","addressCountry":"EG"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Course","name":"Intro / Try Scuba"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"Open Water Diver"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"Advanced Diver"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"Rescue Diver"}},{"@type":"Offer","itemOffered":{"@type":"Course","name":"Divemaster"}},{"@type":"Offer","itemOffered":{"@type":"TouristTrip","name":"Dolphin House Snorkeling Day"}},{"@type":"Offer","itemOffered":{"@type":"TouristTrip","name":"Orange Bay / Giftun Island Beach Day"}},{"@type":"Offer","itemOffered":{"@type":"TouristTrip","name":"Private Speedboat Red Sea Escape"}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can complete beginners dive with Fah-dive in Hurghada?","acceptedAnswer":{"@type":"Answer","text":"Yes. Start with Intro / Try Scuba — your first breath underwater with an instructor beside you, no experience needed. Message us on WhatsApp and tell us your dates."}},{"@type":"Question","name":"Are Fah-dive courses PADI or SDI?","acceptedAnswer":{"@type":"Answer","text":"Both. Fah-dive teaches PADI and SDI courses in Hurghada, from Open Water Diver to Divemaster. Ask on WhatsApp which route fits your plans."}},{"@type":"Question","name":"How much does a diving course or sea trip cost?","acceptedAnswer":{"@type":"Answer","text":"Ask us on WhatsApp at +20 121 030 1026 for the current price of your course or trip — tell us the date and how many people, and we reply with the price and availability."}},{"@type":"Question","name":"Will we definitely see dolphins on the Dolphin House trip?","acceptedAnswer":{"@type":"Answer","text":"Dolphins are wild and free, so sightings can never be guaranteed. We go to their home reef and hope to meet them — the snorkeling day on the Red Sea is beautiful either way."}},{"@type":"Question","name":"Where is Fah-dive located?","acceptedAnswer":{"@type":"Answer","text":"Fah-dive is in Hurghada, on the Red Sea coast of Egypt. Message us on WhatsApp for the meeting point for your course or trip."}}]}
+</script>
+<style>
+:root{
+  --paper:#FFF6E9; --reef:#FF5A3C; --aqua:#00A8B5; --ink:#102A33;
+  --banana:#FFD23F; --pink:#FF8FA3; --foam:#DFF6F4;
+  --ease:cubic-bezier(.22,1,.36,1); --spring:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;overflow-x:hidden;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.anton{font-family:Anton,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.01em}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+::selection{background:var(--banana)}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:var(--paper);border-bottom:3px solid var(--ink)}
+.topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+.wordmark{font-size:30px;text-decoration:none;display:flex;align-items:center;gap:8px;min-height:44px}
+.wordmark .dot{width:14px;height:14px;border-radius:50%;background:var(--reef);border:2.5px solid var(--ink);animation:bob 2.6s var(--ease) infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.wordmark em{font-style:normal;color:var(--reef)}
+.nav{display:none;gap:22px;margin-left:auto;font-weight:700}
+.nav a{text-decoration:none;padding:10px 2px;position:relative}
+.nav a::after{content:"";position:absolute;left:0;bottom:4px;height:4px;width:0;background:var(--banana);transition:width .35s var(--ease)}
+.nav a:hover::after{width:100%}
+.langs{display:flex;gap:5px;margin-left:auto;flex-wrap:wrap}
+.langs button{font:700 12.5px "Space Grotesk",sans-serif;min-width:38px;min-height:38px;padding:6px 8px;border:2px solid var(--ink);border-radius:999px;background:#fff;cursor:pointer;transition:transform .3s var(--spring),background .2s}
+.langs button:hover{transform:translateY(-2px) rotate(-2deg)}
+.langs button.on{background:var(--ink);color:var(--banana)}
+@media(min-width:900px){.nav{display:flex}.langs{margin-left:0}}
+@media(max-width:899px){.topbar .topbar-in{gap:8px}.topbar .wordmark{font-size:22px;gap:6px}.topbar .wordmark .dot{width:11px;height:11px}.topbar .socials{gap:4px;margin-left:auto}.topbar .socials a{width:32px;height:32px}.topbar .socials a svg{width:15px;height:15px}.topbar .langs{margin-left:0}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:34px 0 0;overflow:hidden}
+.hero-kicker{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px}
+.chip{font-weight:700;font-size:13px;border:2.5px solid var(--ink);border-radius:999px;padding:7px 14px;background:#fff;box-shadow:3px 3px 0 var(--ink)}
+.chip.aqua{background:var(--aqua);color:#fff}.chip.banana{background:var(--banana)}
+h1{position:relative;text-align:center;font-size:clamp(46px,12vw,168px);z-index:3;padding-inline:6px}
+h1 .line{display:block;overflow:hidden}
+h1 .word{display:inline-block;animation:wordin 1s var(--ease) both}
+h1 .l2 .word{animation-delay:.14s;color:transparent;-webkit-text-stroke:3px var(--ink)}
+h1 .l3 .word{animation-delay:.28s;color:var(--reef)}
+@keyframes wordin{from{opacity:0;transform:translateY(60%) scale(.96);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+.arch-zone{position:relative;display:flex;justify-content:center;margin-top:clamp(-86px,-9vw,-30px);z-index:2}
+.arch{position:relative;width:min(430px,84vw);aspect-ratio:4/5.1;border-radius:999px 999px 28px 28px;overflow:hidden;border:4px solid var(--ink);box-shadow:12px 12px 0 var(--banana),24px 24px 0 var(--aqua);animation:scalein 1.1s var(--ease) .2s both;background:var(--aqua)}
+@keyframes scalein{from{opacity:0;transform:scale(.94) translateY(30px)}to{opacity:1;transform:none}}
+.arch video,.arch img{position:absolute;inset:0;width:100%;height:112%;object-fit:cover}
+.arch video{opacity:0;transition:opacity .9s var(--ease)}
+.arch video.playing{opacity:1}
+.sticker{position:absolute;z-index:4;font-family:Anton,sans-serif;text-transform:uppercase;font-size:15px;line-height:1.05;text-align:center;border:3px solid var(--ink);padding:12px 14px;box-shadow:4px 4px 0 var(--ink);animation:floaty 4.5s ease-in-out infinite}
+.sticker.s1{left:max(0px,calc(50% - 355px));top:20%;background:var(--pink);border-radius:50%;width:114px;height:114px;font-size:14px;display:grid;place-items:center;transform:rotate(-10deg)}
+.sticker.s2{right:max(0px,calc(50% - 345px));top:26%;background:var(--banana);border-radius:16px;transform:rotate(7deg);animation-delay:.8s}
+.sticker.s3{right:max(0px,calc(50% - 335px));bottom:9%;background:#fff;border-radius:16px;transform:rotate(-6deg);animation-delay:1.6s}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.hero-sub{max-width:640px;margin:34px auto 0;text-align:center;font-size:clamp(16.5px,2.4vw,20px);line-height:1.55;font-weight:500}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px 0 44px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:17px;text-decoration:none;border:3px solid var(--ink);border-radius:999px;padding:15px 28px;min-height:54px;box-shadow:5px 5px 0 var(--ink);transition:transform .35s var(--spring),box-shadow .35s var(--spring)}
+.btn:hover{transform:translate(-2px,-3px) rotate(-1deg);box-shadow:8px 9px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.reef{background:var(--reef);color:var(--ink)}
+.btn.ink{background:var(--ink);color:var(--paper);box-shadow:5px 5px 0 var(--reef)}
+.btn.ink:hover{box-shadow:8px 9px 0 var(--reef)}
+.btn.white{background:#fff;color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--banana);border-block:3px solid var(--ink);overflow:hidden;transform:rotate(-1.2deg) scale(1.02);padding:12px 0}
+.marquee-track{display:flex;gap:0;width:max-content;animation:scrollx 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(20px,3.4vw,32px);white-space:nowrap;padding-right:18px}
+.marquee b{color:var(--reef);font-weight:400}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:76px 0 10px}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head h2{font-size:clamp(42px,8.5vw,96px)}
+.sec-head h2 .hl{color:var(--aqua)}
+.sec-head h2 .hl2{color:var(--reef)}
+.sec-note{font-weight:600;font-size:16.5px;max-width:420px;line-height:1.5;padding-bottom:10px}
+/* reveal animation runs on enter via WAAPI; content is never hidden */
+
+/* ---------- trips rail ---------- */
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px max(20px,calc((100vw - 1240px)/2)) 30px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.trip{scroll-snap-align:center;flex:0 0 min(84vw,400px);border:3.5px solid var(--ink);border-radius:30px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);display:flex;flex-direction:column;transition:transform .45s var(--spring),box-shadow .45s var(--spring)}
+.trip:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:12px 16px 0 var(--ink)}
+.trip .ph{height:250px;overflow:hidden;border-bottom:3.5px solid var(--ink);position:relative}
+.trip .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.trip:hover .ph img{transform:scale(1.07)}
+.trip .num{position:absolute;top:14px;left:14px;background:var(--paper);border:3px solid var(--ink);border-radius:50%;width:52px;height:52px;display:grid;place-items:center;font-family:Anton,sans-serif;font-size:21px;transform:rotate(-8deg)}
+.trip .body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.trip h3{font-size:34px}
+.trip p{font-size:16px;line-height:1.55;font-weight:500;flex:1}
+.trip.aqua{background:var(--aqua);color:#fff}.trip.aqua p{color:#EAFBFC}
+.trip.reef{background:var(--reef)}
+.trip.banana{background:var(--banana)}
+.trip .btn{align-self:flex-start;font-size:15.5px;padding:12px 20px;min-height:48px}
+.rail-dots{display:flex;gap:8px;justify-content:center;padding-bottom:6px}
+.rail-dots button{width:38px;height:38px;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.rail-dots i{width:13px;height:13px;border-radius:50%;border:2.5px solid var(--ink);background:#fff;transition:.3s var(--spring)}
+.rail-dots button.on i{background:var(--reef);transform:scale(1.35)}
+@media(min-width:1100px){.trip{flex-basis:calc((1240px - 40px)/3)}}
+
+/* ---------- reef band ---------- */
+.band{margin-top:70px;position:relative;border-block:4px solid var(--ink);height:min(62vh,520px);overflow:hidden}
+.band img{position:absolute;inset:-12% 0;width:100%;height:124%;object-fit:cover;will-change:transform}
+.band .tag{position:absolute;left:20px;bottom:22px;background:var(--paper);border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);padding:14px 18px;max-width:min(430px,86vw)}
+.band .tag .anton{font-size:26px}
+.band .tag p{font-weight:600;font-size:15px;margin-top:4px;line-height:1.45}
+
+/* ---------- courses ---------- */
+.courses{display:grid;gap:18px;margin-top:30px}
+.course{position:relative;border:3.5px solid var(--ink);border-radius:28px;padding:26px 24px;display:grid;gap:12px;box-shadow:7px 7px 0 var(--ink);transition:transform .45s var(--spring),box-shadow .45s var(--spring)}
+.course:nth-child(odd){transform:rotate(-.7deg)}
+.course:nth-child(even){transform:rotate(.7deg)}
+.course:hover{transform:rotate(0) translateY(-6px);box-shadow:11px 13px 0 var(--ink)}
+.course .lvl{justify-self:start;font-weight:700;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;border:2.5px solid var(--ink);border-radius:999px;padding:6px 13px;background:#fff}
+.course h3{font-size:clamp(32px,6vw,52px)}
+.course p{font-size:16.5px;line-height:1.55;font-weight:500;max-width:560px}
+.course .ghost{position:absolute;right:16px;top:2px;font-family:Anton,sans-serif;font-size:96px;line-height:1;opacity:.16;pointer-events:none}
+.course .btn{justify-self:start;font-size:15.5px;padding:12px 20px;min-height:48px}
+.course.c1{background:#fff}.course.c2{background:var(--foam)}.course.c3{background:#FFE3D9}
+.course.c4{background:#FFF3C4}.course.c5{background:var(--ink);color:var(--paper)}
+.course.c5 .lvl{background:var(--banana);color:var(--ink)}
+.course.c5 .ghost{opacity:.25}
+@media(min-width:900px){
+  .courses{grid-template-columns:1fr 1fr}
+  .course.c5{grid-column:span 2}
+  .course:nth-child(even){translate:0 26px}
+}
+
+/* ---------- steps ---------- */
+.steps{display:grid;gap:18px;margin-top:30px}
+.step{border:3.5px solid var(--ink);border-radius:26px;padding:24px;background:#fff;box-shadow:7px 7px 0 var(--aqua)}
+.step .n{font-family:Anton,sans-serif;font-size:56px;color:var(--reef);line-height:1}
+.step h3{font-size:25px;margin:8px 0 6px}
+.step p{font-weight:500;line-height:1.55;font-size:16px}
+@media(min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- faq ---------- */
+.faq{margin-top:26px;border-top:3.5px solid var(--ink)}
+.faq details{border-bottom:3.5px solid var(--ink)}
+.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;padding:22px 4px;font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(21px,4.4vw,36px);line-height:1.05;min-height:64px;transition:color .25s,padding-left .35s var(--ease)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--reef);padding-left:14px}
+.faq summary .plus{margin-left:auto;flex:none;width:42px;height:42px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-size:24px;background:var(--banana);transition:transform .4s var(--spring)}
+.faq details[open] .plus{transform:rotate(45deg);background:var(--reef)}
+.faq .ans{padding:0 4px 26px;font-size:17px;line-height:1.6;font-weight:500;max-width:760px}
+
+/* ---------- footer ---------- */
+footer{margin-top:84px;background:var(--reef);border-top:4px solid var(--ink);padding:56px 0 120px;overflow:hidden}
+.foot-mega{font-size:clamp(64px,15.5vw,210px);text-align:center;color:var(--ink);white-space:nowrap}
+.foot-mega em{font-style:normal;color:var(--paper);-webkit-text-stroke:3px var(--ink)}
+.foot-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px;align-items:center}
+.foot-meta{text-align:center;margin-top:30px;font-weight:600;line-height:1.7;font-size:15.5px}
+.foot-meta .langs-foot{font-family:Anton,sans-serif;letter-spacing:.08em;font-size:17px}
+.stock-note{text-align:center;margin-top:16px;font-size:13px;font-weight:600;opacity:.85}
+
+/* ---------- sticky mobile bar ---------- */
+.stickybar{position:fixed;left:14px;right:14px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;display:flex;gap:10px}
+.stickybar a{flex:1;justify-content:center}
+@media(min-width:900px){.stickybar{display:none}footer{padding-bottom:56px}}
+
+
+/* ---------- socials ---------- */
+.socials{display:flex;gap:7px;align-items:center}
+.socials a{width:38px;height:38px;border:2.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink);text-decoration:none;box-shadow:3px 3px 0 var(--ink);transition:transform .35s var(--spring),background .2s}
+.socials a:hover{transform:translateY(-3px) rotate(-6deg);background:var(--banana)}
+.socials a svg{width:18px;height:18px}
+.socials a.wa{background:#25D366}
+.foot-socials{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.foot-socials a{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:16px;text-decoration:none;background:var(--paper);border:3px solid var(--ink);border-radius:999px;padding:12px 20px;min-height:50px;box-shadow:5px 5px 0 var(--ink);transition:transform .35s var(--spring),box-shadow .35s var(--spring)}
+.foot-socials a:hover{transform:translate(-2px,-3px) rotate(-1.5deg);box-shadow:8px 9px 0 var(--ink)}
+.foot-socials a svg{width:21px;height:21px}
+.foot-socials a.wa{background:#25D366}
+.social-note{text-align:center;margin-top:14px;font-weight:700;font-size:14.5px}
+.social-note.pulse{animation:pulseNote .6s var(--spring)}
+/* official social brand colours */
+.socials a.ig,.foot-socials a.ig{background:linear-gradient(45deg,#833AB4,#FD1D1D,#FCB045);color:#fff}
+.socials a.fb,.foot-socials a.fb{background:#1877F2;color:#fff}
+.socials a.tt,.foot-socials a.tt{background:#000;color:#fff}
+.socials a.tt svg,.foot-socials a.tt svg{filter:drop-shadow(-1.5px 0 #25F4EE) drop-shadow(1.5px 0 #FE2C55)}
+.socials a.yt,.foot-socials a.yt{background:#FF0000;color:#fff}
+.socials a.wa,.foot-socials a.wa{background:#25D366;color:#fff}
+.socials a.ig:hover,.socials a.fb:hover,.socials a.tt:hover,.socials a.yt:hover,.socials a.wa:hover{filter:brightness(1.08)}
+
+@keyframes pulseNote{0%{transform:scale(1)}40%{transform:scale(1.12) rotate(-1deg)}100%{transform:scale(1)}}
+.trip .ask{display:inline-block;margin-top:2px;font-weight:700;font-size:15px;text-underline-offset:3px}
+.trip .ph a{display:block;height:100%}
+
+/* ---------- sound toggle ---------- */
+.sound-btn{position:fixed;right:14px;bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:80;display:inline-flex;align-items:center;gap:9px;font:700 15px "Space Grotesk",sans-serif;border:3px solid var(--ink);border-radius:999px;padding:12px 18px;min-height:50px;background:var(--aqua);color:#fff;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .35s var(--spring),box-shadow .35s var(--spring),background .25s}
+.sound-btn:hover{transform:translate(-2px,-3px) rotate(-1deg);box-shadow:8px 9px 0 var(--ink)}
+.sound-btn .bubbles{display:flex;gap:3px;align-items:flex-end;height:18px}
+.sound-btn .bubbles i{width:6px;height:6px;border-radius:50%;border:2px solid #fff;display:block}
+.sound-btn.on{background:var(--ink);color:var(--banana)}
+.sound-btn.on .bubbles i{border-color:var(--banana);animation:bubbleUp 1.4s ease-in-out infinite}
+.sound-btn.on .bubbles i:nth-child(2){animation-delay:.25s;width:8px;height:8px}
+.sound-btn.on .bubbles i:nth-child(3){animation-delay:.5s}
+@keyframes bubbleUp{0%,100%{transform:translateY(3px);opacity:.55}50%{transform:translateY(-5px);opacity:1}}
+@media(min-width:900px){.sound-btn{bottom:calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));right:22px}}
+
+/* ---------- trip detail pages ---------- */
+.trip-page{display:none}
+body.on-trip .trip-page.active{display:block;animation:pageIn .55s var(--ease) both}
+body.on-trip main#top{display:none}
+@keyframes pageIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.tp-hero{position:relative;border-bottom:4px solid var(--ink);overflow:hidden;background:var(--aqua)}
+.tp-hero .media{position:relative;height:min(72vh,600px);min-height:430px}
+.tp-hero video,.tp-hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tp-hero video{opacity:0;transition:opacity .9s var(--ease)}
+.tp-hero video.playing{opacity:1}
+.tp-hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,42,51,.28),transparent 38%,transparent 55%,rgba(16,42,51,.55))}
+.tp-hero .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 0 30px;color:#fff}
+.tp-hero h1{text-align:left;font-size:clamp(42px,9.5vw,118px);color:#fff;text-shadow:4px 4px 0 var(--ink);max-width:900px}
+.tp-kicker{display:inline-block;background:var(--banana);color:var(--ink);border:3px solid var(--ink);border-radius:999px;font-weight:700;padding:7px 15px;box-shadow:4px 4px 0 var(--ink);margin-bottom:16px;transform:rotate(-1.5deg)}
+.tp-sub{font-size:clamp(16.5px,2.6vw,21px);font-weight:600;line-height:1.5;max-width:640px;margin-top:14px;text-shadow:1px 1px 0 rgba(16,42,51,.6)}
+.back-btn{position:absolute;top:18px;left:max(20px,calc((100vw - 1240px)/2));z-index:5;display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;background:var(--paper);border:3px solid var(--ink);border-radius:999px;padding:11px 18px;min-height:48px;box-shadow:4px 4px 0 var(--ink);transition:transform .35s var(--spring)}
+.back-btn:hover{transform:translateX(-4px) rotate(-1deg)}
+.tp-facts{display:flex;gap:10px;flex-wrap:wrap;padding:26px 0 4px}
+.tp-facts .fact{border:3px solid var(--ink);border-radius:18px;background:#fff;box-shadow:5px 5px 0 var(--ink);padding:13px 17px;font-weight:600;font-size:15.5px}
+.tp-facts .fact b{display:block;font-family:Anton,sans-serif;text-transform:uppercase;font-size:13px;letter-spacing:.1em;color:var(--aqua);margin-bottom:2px}
+.tp-facts .fact.hot{background:var(--banana)}
+.tp-sec{padding:52px 0 6px}
+.tp-sec h2{font-size:clamp(38px,7.5vw,76px);margin-bottom:16px}
+.tp-sec h2 .hl{color:var(--aqua)} .tp-sec h2 .hl2{color:var(--reef)}
+.tp-sec .lead{font-size:18px;line-height:1.65;font-weight:500;max-width:780px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.gallery figure{border:3.5px solid var(--ink);border-radius:24px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);position:relative;background:var(--aqua)}
+.gallery figure:first-child{grid-column:span 2}
+.gallery img,.gallery video{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;display:block}
+.gallery figure:first-child img,.gallery figure:first-child video{aspect-ratio:16/9}
+.gallery button{all:unset;display:block;width:100%;height:100%;cursor:zoom-in}
+.gallery button:focus-visible{outline:4px solid var(--reef);outline-offset:-4px}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper);border:2.5px solid var(--ink);border-radius:999px;font-weight:700;font-size:13px;padding:6px 12px;pointer-events:none}
+@media(min-width:900px){.gallery{grid-template-columns:repeat(4,1fr)}.gallery figure:first-child{grid-column:span 2;grid-row:span 2}.gallery figure:first-child img{aspect-ratio:auto;height:100%}}
+.day-steps{display:grid;gap:16px;margin-top:10px}
+@media(min-width:900px){.day-steps{grid-template-columns:repeat(2,1fr)}}
+.day-step{display:flex;gap:16px;border:3.5px solid var(--ink);border-radius:24px;padding:20px;background:#fff;box-shadow:6px 6px 0 var(--banana)}
+.day-step:nth-child(even){box-shadow:6px 6px 0 var(--aqua)}
+.day-step .n{font-family:Anton,sans-serif;font-size:44px;line-height:1;color:var(--reef);flex:none}
+.day-step h3{font-size:23px;margin-bottom:5px}
+.day-step p{font-weight:500;line-height:1.55;font-size:16px}
+.two-col{display:grid;gap:18px;margin-top:10px}
+@media(min-width:900px){.two-col{grid-template-columns:1fr 1fr}}
+.info-card{border:3.5px solid var(--ink);border-radius:26px;padding:24px;box-shadow:7px 7px 0 var(--ink)}
+.info-card.aqua{background:var(--foam)} .info-card.pink{background:#FFE3D9} .info-card.banana{background:#FFF3C4}
+.info-card h3{font-size:30px;margin-bottom:12px}
+.info-card ul{list-style:none;padding:0;display:grid;gap:10px;font-weight:600;font-size:16.5px;line-height:1.45}
+.info-card li{display:flex;gap:10px}
+.info-card li::before{content:"✦";color:var(--reef);flex:none}
+.safety-band{margin-top:44px;background:var(--ink);color:var(--paper);border:4px solid var(--ink);border-radius:30px;padding:32px 26px;box-shadow:9px 9px 0 var(--reef)}
+.safety-band h2{color:var(--banana);font-size:clamp(34px,6.5vw,60px);margin-bottom:14px}
+.safety-band p{font-size:17.5px;line-height:1.65;font-weight:500;max-width:820px}
+.other-trips{display:grid;gap:18px;margin-top:12px;padding-bottom:30px}
+@media(min-width:900px){.other-trips{grid-template-columns:1fr 1fr}}
+.other-card{border:3.5px solid var(--ink);border-radius:26px;overflow:hidden;box-shadow:7px 7px 0 var(--ink);text-decoration:none;display:block;transition:transform .45s var(--spring),box-shadow .45s var(--spring)}
+.other-card:hover{transform:translateY(-7px) rotate(-.6deg);box-shadow:11px 14px 0 var(--ink)}
+.other-card img{width:100%;height:210px;object-fit:cover;border-bottom:3.5px solid var(--ink)}
+.other-card .oc-body{padding:20px 22px 24px}
+.other-card h3{font-size:31px;margin-bottom:6px}
+.other-card p{font-weight:500;line-height:1.5}
+.other-card .go{font-weight:700;margin-top:12px;display:inline-block;text-decoration:underline;text-underline-offset:3px}
+.other-card.aqua{background:var(--aqua);color:#fff}.other-card.reef{background:var(--reef)}.other-card.banana{background:var(--banana)}
+.trip-sticky{position:fixed;left:14px;right:14px;bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;display:none}
+body.on-trip .trip-sticky{display:block}
+body.on-trip .stickybar{display:none}
+.trip-sticky a{width:100%;justify-content:center}
+@media(min-width:900px){.trip-sticky{left:auto;right:22px;bottom:calc(86px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:min(420px,90vw)}}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(16,42,51,.94);display:none;place-items:center;padding:20px}
+.lightbox.open{display:grid}
+.lightbox img{max-width:min(1100px,94vw);max-height:82vh;border:4px solid var(--paper);border-radius:20px;object-fit:contain}
+.lightbox .lb-btn{position:absolute;width:52px;height:52px;border-radius:50%;border:3px solid var(--ink);background:var(--banana);font-size:24px;font-weight:700;cursor:pointer;display:grid;place-items:center;box-shadow:4px 4px 0 var(--ink)}
+.lightbox .lb-close{top:18px;right:18px}
+.lightbox .lb-prev{left:14px;top:50%;transform:translateY(-50%)}
+.lightbox .lb-next{right:14px;top:50%;transform:translateY(-50%)}
+.lightbox .lb-cap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:var(--paper);font-weight:700}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  
+  .marquee-track{animation:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark anton" href="#top" aria-label="Fah-dive home"><span class="dot"></span>Fah<em>-dive</em></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#trips">Sea Trips</a><a href="#courses">Dive Courses</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="socials" role="group" aria-label="Fah-dive social media"><a class="wa" href="https://wa.me/201210301026?text=Hello%20Fah-dive!" aria-label="Fah-dive on WhatsApp" title="Fah-dive on WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg></a><a class="ig" href="#" aria-label="Instagram — link coming soon" title="Instagram — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" stroke="none"/></svg></a><a class="fb" href="#" aria-label="Facebook — link coming soon" title="Facebook — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 21v-7h2.6l.5-3.2h-3.1V8.6c0-.9.3-1.6 1.7-1.6h1.5V4.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.8H8.8V14h2.7v7h3Z"/></svg></a><a class="tt" href="#" aria-label="TikTok — link coming soon" title="TikTok — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.7 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.1 2.6-2.9V3h3.2Z"/></svg></a><a class="yt" href="#" aria-label="YouTube — link coming soon" title="YouTube — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.9C18.2 5 12 5 12 5s-6.2 0-7.8.3A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.9C5.8 19 12 19 12 19s6.2 0 7.8-.3a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg></a></div>
+    <div class="langs" role="group" aria-label="Language preview">
+      <button type="button" class="on" data-lang="en">EN</button><button type="button" data-lang="de">DE</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="it">IT</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="nl">NL</button><button type="button" data-lang="pl">PL</button><button type="button" data-lang="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <p class="hero-kicker">
+        <span class="chip aqua">Hurghada · Red Sea · Egypt</span>
+        <span class="chip banana">PADI + SDI</span>
+      </p>
+      <h1 class="anton" id="slogan">
+        <span class="line l1"><span class="word">Learn to</span></span>
+        <span class="line l2"><span class="word">breathe</span></span>
+        <span class="line l3"><span class="word">underwater</span></span>
+      </h1>
+      <div class="arch-zone">
+        <div class="sticker s1">Beginners welcome</div>
+        <div class="sticker s2">5 dive courses</div>
+        <div class="sticker s3">3 sea trips</div>
+        <div class="arch">
+          <img src="assets/img-964049c318.webp" alt="Divers swimming over a coral reef in clear blue water" width="960" height="540">
+          <video id="heroVideo" src="assets/hero.mp4" poster="assets/img-964049c318.webp" muted loop playsinline preload="metadata" aria-label="Underwater video of divers and reef fish in clear blue sea"></video>
+        </div>
+      </div>
+      <p class="hero-sub" id="heroSub">Fah-dive is your diving school in <strong>Hurghada, Red Sea, Egypt</strong> — PADI &amp; SDI courses from your very first breath underwater to Divemaster, plus unforgettable sea trips. Prices? Just ask us.</p>
+      <div class="hero-cta">
+        <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20to%20book%20a%20dive%20in%20Hurghada." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+          <span id="ctaBook">Book on WhatsApp</span></a>
+        <a class="btn white" href="#trips">See the sea trips ↓</a>
+      </div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
+  </div>
+
+  <!-- SEA TRIPS -->
+  <section id="trips" aria-labelledby="tripsH">
+    <div class="wrap sec-head reveal">
+      <h2 class="anton" id="tripsH">Sea <span class="hl">trips</span></h2>
+      <p class="sec-note">Three ways to spend a day on the Red Sea. Swipe through — then ask us the price on WhatsApp.</p>
+    </div>
+    <div class="rail" id="tripRail">
+      <article class="trip aqua reveal">
+        <div class="ph"><a href="#trip/dolphin-house" aria-label="Open the Dolphin House trip page"><img src="assets/img-95c2c4eeed.webp" alt="A pod of wild dolphins swimming in clear turquoise sea with a snorkeler" loading="lazy" width="1140" height="660"><span class="num">01</span></a></div>
+        <div class="body">
+          <h3 class="anton">Dolphin House Snorkeling Day</h3>
+          <p>A full boat day to the dolphins' home reef — snorkel over coral gardens and hope to meet wild dolphins in their own sea.</p>
+          <a class="btn white" href="#trip/dolphin-house">See full trip page →</a><a class="ask" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Dolphin%20House%20Snorkeling%20Day.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask price on WhatsApp</a>
+        </div>
+      </article>
+      <article class="trip reef reveal">
+        <div class="ph"><a href="#trip/orange-bay" aria-label="Open the Orange Bay trip page"><img src="assets/img-b16a28c014.webp" alt="Orange Bay on Giftun Island — white sand and turquoise water in Hurghada" loading="lazy" width="1600" height="545"><span class="num">02</span></a></div>
+        <div class="body">
+          <h3 class="anton">Orange Bay · Giftun Island</h3>
+          <p>White sand, water so clear it looks unreal, and a lazy beach day on Giftun Island — Hurghada's famous island escape.</p>
+          <a class="btn ink" href="#trip/orange-bay">See full trip page →</a><a class="ask" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Orange%20Bay%20%2F%20Giftun%20Island%20Beach%20Day.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask price on WhatsApp</a>
+        </div>
+      </article>
+      <article class="trip banana reveal">
+        <div class="ph"><a href="#trip/private-speedboat" aria-label="Open the Private Speedboat trip page"><img src="assets/img-93f41fdb29.webp" alt="Speedboats carving white wakes through turquoise Red Sea water near Hurghada" loading="lazy" width="1600" height="1067"><span class="num">03</span></a></div>
+        <div class="body">
+          <h3 class="anton">Private Speedboat Escape</h3>
+          <p>Your boat, your people, your Red Sea. Fly over turquoise water and stop where the sea looks best that day.</p>
+          <a class="btn white" href="#trip/private-speedboat">See full trip page →</a><a class="ask" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Private%20Speedboat%20Red%20Sea%20Escape.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask price on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+    <div class="rail-dots" id="railDots" role="group" aria-label="Choose trip"></div>
+  </section>
+
+  <!-- REEF BAND -->
+  <div class="band">
+    <img id="bandImg" src="assets/img-b998d96e28.webp" alt="A scuba diver beside a wall of red and orange coral with hundreds of orange fish in the Red Sea" loading="lazy" width="1536" height="1024">
+    <div class="tag reveal">
+      <p class="anton">This is your classroom.</p>
+      <p>Red Sea reefs, warm clear water, colour everywhere. Learn here and every other sea feels quiet.</p>
+    </div>
+  </div>
+
+  <!-- COURSES -->
+  <section id="courses" aria-labelledby="coursesH">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2 class="anton" id="coursesH">Dive <span class="hl2">courses</span></h2>
+        <p class="sec-note">PADI &amp; SDI, one ladder: try it, certify, explore deeper, protect others, lead the dive.</p>
+      </div>
+      <div class="courses">
+        <article class="course c1 reveal"><span class="ghost">01</span><span class="lvl">Try it</span>
+          <h3 class="anton">Intro / Try Scuba</h3>
+          <p>Never dived? Perfect. Your first breath underwater, an instructor right beside you, and a reef full of colour. This is where it starts.</p>
+          <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Intro%20%2F%20Try%20Scuba%20course.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+        </article>
+        <article class="course c2 reveal"><span class="ghost">02</span><span class="lvl">Certify</span>
+          <h3 class="anton">Open Water Diver</h3>
+          <p>Your licence to dive the world. Learn the skills, earn your PADI or SDI certification, and dive with a buddy anywhere on Earth.</p>
+          <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Open%20Water%20Diver%20course.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+        </article>
+        <article class="course c3 reveal"><span class="ghost">03</span><span class="lvl">Explore</span>
+          <h3 class="anton">Advanced Diver</h3>
+          <p>Already certified? Go deeper, navigate wrecks and reefs, and sharpen your buoyancy until the water feels like flying.</p>
+          <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Advanced%20Diver%20course.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+        </article>
+        <article class="course c4 reveal"><span class="ghost">04</span><span class="lvl">Protect</span>
+          <h3 class="anton">Rescue Diver</h3>
+          <p>The course divers call the most rewarding. Learn to look after your buddy and handle problems calmly, before they grow.</p>
+          <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Rescue%20Diver%20course.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+        </article>
+        <article class="course c5 reveal"><span class="ghost">05</span><span class="lvl">Lead</span>
+          <h3 class="anton">Divemaster</h3>
+          <p>Turn your love of the sea into a profession. Train to lead dives, guide certified divers, and work in dive centres around the world.</p>
+          <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20the%20Divemaster%20course.%20What%20is%20the%20price%3F" target="_blank" rel="noopener">Ask on WhatsApp →</a>
+        </article>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal"><p class="n">1</p><h3 class="anton">Message us</h3><p>Tap any WhatsApp button and tell us the course or trip you want — in your own language.</p></div>
+        <div class="step reveal"><p class="n">2</p><h3 class="anton">Date + people</h3><p>Tell us your date, how many people, and your level. We reply with the price and availability.</p></div>
+        <div class="step reveal"><p class="n">3</p><h3 class="anton">See you in the sea</h3><p>We confirm your day and meeting point in Hurghada. You bring a towel and a smile.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqH">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2 class="anton" id="faqH">Questions<span class="hl2">?</span></h2></div>
+      <div class="faq reveal">
+        <details><summary>Can complete beginners dive?<span class="plus">+</span></summary>
+          <p class="ans">Yes. Start with Intro / Try Scuba — your first breath underwater with an instructor beside you, no experience needed. Message us on WhatsApp and tell us your dates.</p></details>
+        <details><summary>PADI or SDI?<span class="plus">+</span></summary>
+          <p class="ans">Both. Fah-dive teaches PADI and SDI courses in Hurghada, from Open Water Diver to Divemaster. Ask on WhatsApp which route fits your plans.</p></details>
+        <details><summary>How much does it cost?<span class="plus">+</span></summary>
+          <p class="ans">Ask us on WhatsApp at +20 121 030 1026 for the current price of your course or trip — tell us the date and how many people, and we reply with the price and availability.</p></details>
+        <details><summary>Will we definitely see dolphins?<span class="plus">+</span></summary>
+          <p class="ans">Dolphins are wild and free, so sightings can never be guaranteed. We go to their home reef and hope to meet them — the snorkeling day on the Red Sea is beautiful either way.</p></details>
+        <details><summary>Where is Fah-dive?<span class="plus">+</span></summary>
+          <p class="ans">Fah-dive is in Hurghada, on the Red Sea coast of Egypt. Message us on WhatsApp for the meeting point for your course or trip.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<article class="trip-page" id="page-dolphin-house" data-title="Dolphin House Snorkeling Day — Fah-dive Hurghada" data-wa="https://wa.me/201210301026?text=Hello%20Fah-dive%21%20I%20want%20the%20Dolphin%20House%20Snorkeling%20Day.%20What%20is%20the%20price%3F" data-wa-label="Ask price on WhatsApp →" aria-label="Dolphin House Snorkeling Day">
+  <div class="tp-hero">
+    <div class="media">
+      <img class="poster" src="assets/img-95c2c4eeed.webp" alt="A pod of wild dolphins swimming in clear turquoise sea">
+      <video data-trip-video data-src="assets/hero.mp4" poster="assets/img-95c2c4eeed.webp" muted loop playsinline preload="none" aria-label="Underwater video of divers and reef fish in clear blue sea"></video>
+      <div class="shade"></div>
+      <a class="back-btn" href="#trips">← All sea trips</a>
+      <div class="cap"><div class="wrap">
+        <span class="tp-kicker">Sea trip 01 · Snorkeling day</span>
+        <h1 class="anton">Dolphin House Snorkeling Day</h1>
+        <p class="tp-sub">A full boat day to the dolphins' home reef — snorkel over coral gardens and hope to meet wild dolphins in their own sea.</p>
+      </div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tp-facts reveal">
+      <p class="fact"><b>Where</b>Hurghada · Red Sea · Egypt</p>
+      <p class="fact hot"><b>Price</b>Ask on WhatsApp</p>
+      <p class="fact"><b>Booking</b>WhatsApp +20 121 030 1026</p>
+      <p class="fact"><b>Full details</b>Ask us — date + people</p>
+    </div>
+
+    <section class="tp-sec reveal"><h2 class="anton">About this <span class="hl">trip</span></h2>
+      <p class="lead">Out on the Red Sea from Hurghada, Dolphin House is the reef area where wild dolphins are often seen in their natural home. The heart of the day is simple: time on the boat, time in clear warm water, and snorkeling over coral gardens full of colour — with the hope, never the promise, of dolphins joining the scene. They are wild and free, and that is exactly what makes meeting them unforgettable.</p></section>
+
+    <section class="tp-sec"><h2 class="anton">Photos <span class="hl2">&amp; video</span></h2>
+      <div class="gallery"><figure><button type="button" data-lightbox data-src="assets/img-95c2c4eeed.webp" data-cap="The dolphins' home sea" aria-label="Open photo: The dolphins' home sea"><img src="assets/img-95c2c4eeed.webp" alt="Wild dolphins in clear turquoise water" loading="lazy"></button><figcaption>The dolphins' home sea</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-bad897e5ae.webp" data-cap="Face to face, their choice" aria-label="Open photo: Face to face, their choice"><img src="assets/img-bad897e5ae.webp" alt="A snorkeler beside wild dolphins underwater" loading="lazy"></button><figcaption>Face to face, their choice</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-5bb4db242b.webp" data-cap="Swimming their way" aria-label="Open photo: Swimming their way"><img src="assets/img-5bb4db242b.webp" alt="Dolphins and a snorkeler in blue water" loading="lazy"></button><figcaption>Swimming their way</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-ccc9a0e4b1.webp" data-cap="Coral garden snorkel" aria-label="Open photo: Coral garden snorkel"><img src="assets/img-ccc9a0e4b1.webp" alt="A snorkeler over a colourful coral reef with orange fish" loading="lazy"></button><figcaption>Coral garden snorkel</figcaption></figure><figure><video data-trip-video data-src="assets/hero.mp4" poster="assets/img-95c2c4eeed.webp" muted loop playsinline preload="none" aria-label="Underwater sea video"></video><figcaption>▶ Under the surface</figcaption></figure></div>
+      <p class="stock-note" style="text-align:left">Free stock photos &amp; video for now — Fah-dive's own sea footage is coming soon. Tap a photo to see it big.</p>
+    </section>
+
+    <section class="tp-sec"><h2 class="anton">Your day, <span class="hl">step by step</span></h2>
+      <div class="day-steps"><div class="day-step reveal"><p class="n">1</p><div><h3 class="anton">Message us first</h3><p>Tap the WhatsApp button and tell us your date and how many people. We reply with the price, availability and your meeting point in Hurghada.</p></div></div>
+<div class="day-step reveal"><p class="n">2</p><div><h3 class="anton">Meet & sail out</h3><p>Meet us at the confirmed point, step on board, and sail out over turquoise water toward the dolphins' home reef.</p></div></div>
+<div class="day-step reveal"><p class="n">3</p><div><h3 class="anton">Snorkel the reef</h3><p>Mask on, into the clear water. Drift over coral gardens and colourful fish — at your own pace, beginners welcome.</p></div></div>
+<div class="day-step reveal"><p class="n">4</p><div><h3 class="anton">Hope for dolphins</h3><p>We watch respectfully for wild dolphins in their home. If they come close, it is their choice — and pure magic.</p></div></div>
+<div class="day-step reveal"><p class="n">5</p><div><h3 class="anton">Sea, sun & swim</h3><p>More time in the water and on deck. The exact order of stops depends on the sea that day — ask us on WhatsApp.</p></div></div>
+<div class="day-step reveal"><p class="n">6</p><div><h3 class="anton">Sail home</h3><p>Cruise back to Hurghada with salty hair and a camera full of blue. Tell us how it was — we love hearing it.</p></div></div></div></section>
+
+    <section class="tp-sec"><div class="two-col">
+      <div class="info-card aqua reveal"><h3 class="anton">Who it is for</h3><ul><li>First-time snorkelers and confident swimmers alike</li>
+<li>Families and couples who love wild animals</li>
+<li>Anyone whose dream is seeing dolphins free, not in a pool</li>
+<li>Divers on a rest day who still want the sea</li></ul></div>
+      <div class="info-card banana reveal"><h3 class="anton">What to bring</h3><ul><li>Swimsuit & towel</li>
+<li>Reef-safe sunscreen, hat & sunglasses</li>
+<li>Water bottle</li>
+<li>Phone or camera for the blue</li>
+<li>Tell us on WhatsApp if you need anything else</li></ul></div>
+    </div></section>
+
+    <div class="safety-band reveal"><h2 class="anton">Safety &amp; the sea</h2><p>Dolphins here are wild — sightings can never be guaranteed, and we never chase, touch or feed them. In the water: listen to the briefing, never touch coral, keep a respectful distance from all marine life, and tell us your swimming level and any medical conditions on WhatsApp before the day. Weather and sea conditions can change the plan — safety always comes first.</p></div>
+
+    <section class="tp-sec"><h2 class="anton">Questions<span class="hl2">?</span></h2>
+      <div class="faq reveal"><details><summary>Will we definitely see dolphins?<span class="plus">+</span></summary><p class="ans">No one can promise that — dolphins are wild and free, so sightings are never guaranteed. We go to their home reef and hope to meet them; the snorkeling day is beautiful either way.</p></details>
+<details><summary>Can beginners and non-divers join?<span class="plus">+</span></summary><p class="ans">Yes. This is a snorkeling day, no diving licence needed. Tell us your swimming level on WhatsApp so we can look after you properly.</p></details>
+<details><summary>How much does it cost, and what is included?<span class="plus">+</span></summary><p class="ans">Ask us on WhatsApp at +20 121 030 1026 with your date and number of people — we reply with the current price and exactly what is included.</p></details>
+<details><summary>Where do we meet?<span class="plus">+</span></summary><p class="ans">Fah-dive is in Hurghada, Red Sea, Egypt. We confirm your exact meeting point on WhatsApp when you book.</p></details></div></section>
+
+    <section class="tp-sec"><h2 class="anton">More sea <span class="hl">trips</span></h2>
+      <div class="other-trips"><a class="other-card reef" href="#trip/orange-bay">
+          <img src="assets/img-b16a28c014.webp" alt="Orange Bay on Giftun Island — white sand and turquoise water in Hurghada" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Orange Bay · Giftun Island Beach Day</h3><p>White sand, water so clear it looks unreal, and a lazy beach day on Giftun Island — Hurghada's famous island escape.</p><span class="go">See full trip page →</span></div></a>
+<a class="other-card banana" href="#trip/private-speedboat">
+          <img src="assets/img-93f41fdb29.webp" alt="Speedboats carving white wakes through turquoise Red Sea water near Hurghada" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Private Speedboat Red Sea Escape</h3><p>Your boat, your people, your Red Sea. Fly over turquoise water and stop where the sea looks best that day.</p><span class="go">See full trip page →</span></div></a></div></section>
+  </div>
+</article>
+
+<article class="trip-page" id="page-orange-bay" data-title="Orange Bay · Giftun Island Beach Day — Fah-dive Hurghada" data-wa="https://wa.me/201210301026?text=Hello%20Fah-dive%21%20I%20want%20the%20Orange%20Bay%20/%20Giftun%20Island%20Beach%20Day.%20What%20is%20the%20price%3F" data-wa-label="Ask price on WhatsApp →" aria-label="Orange Bay · Giftun Island Beach Day">
+  <div class="tp-hero">
+    <div class="media">
+      <img class="poster" src="assets/img-b16a28c014.webp" alt="Orange Bay on Giftun Island — white sand and turquoise water in Hurghada">
+      <video data-trip-video data-src="assets/hero.mp4" poster="assets/img-b16a28c014.webp" muted loop playsinline preload="none" aria-label="Underwater video of divers and reef fish in clear blue sea"></video>
+      <div class="shade"></div>
+      <a class="back-btn" href="#trips">← All sea trips</a>
+      <div class="cap"><div class="wrap">
+        <span class="tp-kicker">Sea trip 02 · Island beach day</span>
+        <h1 class="anton">Orange Bay · Giftun Island Beach Day</h1>
+        <p class="tp-sub">White sand, water so clear it looks unreal, and a lazy beach day on Giftun Island — Hurghada's famous island escape.</p>
+      </div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tp-facts reveal">
+      <p class="fact"><b>Where</b>Hurghada · Red Sea · Egypt</p>
+      <p class="fact hot"><b>Price</b>Ask on WhatsApp</p>
+      <p class="fact"><b>Booking</b>WhatsApp +20 121 030 1026</p>
+      <p class="fact"><b>Full details</b>Ask us — date + people</p>
+    </div>
+
+    <section class="tp-sec reveal"><h2 class="anton">About this <span class="hl">trip</span></h2>
+      <p class="lead">Orange Bay sits on Giftun Island, out in the Red Sea from Hurghada — a curve of white sand where the water turns every shade of turquoise and stays shallow and clear at the shore. It is the slow day: swim, float, walk the sand, sit in the shallows, and let the island do the rest. If your holiday needs one postcard day, this is it.</p></section>
+
+    <section class="tp-sec"><h2 class="anton">Photos <span class="hl2">&amp; video</span></h2>
+      <div class="gallery"><figure><button type="button" data-lightbox data-src="assets/img-b16a28c014.webp" data-cap="The famous bay" aria-label="Open photo: The famous bay"><img src="assets/img-b16a28c014.webp" alt="Orange Bay beach with turquoise water and white sand" loading="lazy"></button><figcaption>The famous bay</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-ccf6f1f9c1.webp" data-cap="Water like glass" aria-label="Open photo: Water like glass"><img src="assets/img-ccf6f1f9c1.webp" alt="Clear shallow turquoise water at Orange Bay beach" loading="lazy"></button><figcaption>Water like glass</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-4a2ea83860.webp" data-cap="Island lagoon" aria-label="Open photo: Island lagoon"><img src="assets/img-4a2ea83860.webp" alt="Giftun Island lagoon, pier, umbrellas and boats" loading="lazy"></button><figcaption>Island lagoon</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-b998d96e28.webp" data-cap="The reef world nearby" aria-label="Open photo: The reef world nearby"><img src="assets/img-b998d96e28.webp" alt="A diver beside red coral with hundreds of orange fish" loading="lazy"></button><figcaption>The reef world nearby</figcaption></figure><figure><video data-trip-video data-src="assets/hero.mp4" poster="assets/img-b16a28c014.webp" muted loop playsinline preload="none" aria-label="Underwater sea video"></video><figcaption>▶ Red Sea blue</figcaption></figure></div>
+      <p class="stock-note" style="text-align:left">Free stock photos &amp; video for now — Fah-dive's own sea footage is coming soon. Tap a photo to see it big.</p>
+    </section>
+
+    <section class="tp-sec"><h2 class="anton">Your day, <span class="hl">step by step</span></h2>
+      <div class="day-steps"><div class="day-step reveal"><p class="n">1</p><div><h3 class="anton">Message us first</h3><p>Tap the WhatsApp button and tell us your date and how many people. We reply with the price, availability and your meeting point in Hurghada.</p></div></div>
+<div class="day-step reveal"><p class="n">2</p><div><h3 class="anton">Sail to Giftun Island</h3><p>Board in Hurghada and cruise out over open turquoise water toward the island.</p></div></div>
+<div class="day-step reveal"><p class="n">3</p><div><h3 class="anton">Arrive at Orange Bay</h3><p>White sand, shallow clear water, thatched shade. Step in — the sea here is warm and gentle at the shore.</p></div></div>
+<div class="day-step reveal"><p class="n">4</p><div><h3 class="anton">Beach your way</h3><p>Swim, float, stroll the sandbar, take the photos. This part of the day is yours to slow down.</p></div></div>
+<div class="day-step reveal"><p class="n">5</p><div><h3 class="anton">Swim & snorkel time</h3><p>Cool off in the bay and explore the clear water. The exact order of the day depends on the sea — ask us on WhatsApp.</p></div></div>
+<div class="day-step reveal"><p class="n">6</p><div><h3 class="anton">Sail home</h3><p>Cruise back to Hurghada as the light turns golden over the Red Sea.</p></div></div></div></section>
+
+    <section class="tp-sec"><div class="two-col">
+      <div class="info-card aqua reveal"><h3 class="anton">Who it is for</h3><ul><li>Beach lovers and sun seekers</li>
+<li>Couples who want the postcard day</li>
+<li>Families who like shallow, clear water</li>
+<li>Anyone who wants beauty without effort</li></ul></div>
+      <div class="info-card banana reveal"><h3 class="anton">What to bring</h3><ul><li>Swimsuit & towel</li>
+<li>Reef-safe sunscreen, hat & sunglasses</li>
+<li>Water bottle</li>
+<li>Phone or camera — you will use it</li>
+<li>Tell us on WhatsApp if you need anything else</li></ul></div>
+    </div></section>
+
+    <div class="safety-band reveal"><h2 class="anton">Safety &amp; the sea</h2><p>In the water: listen to the briefing, never touch coral, and keep a respectful distance from marine life. Tell us your swimming level and any medical conditions on WhatsApp before the day, and look after each other in the sun — shade and water are your friends. Weather and sea conditions can change the plan — safety always comes first.</p></div>
+
+    <section class="tp-sec"><h2 class="anton">Questions<span class="hl2">?</span></h2>
+      <div class="faq reveal"><details><summary>Is Orange Bay good for non-swimmers?<span class="plus">+</span></summary><p class="ans">The shore water is shallow and clear, which many guests love for paddling and floating. Tell us your swimming level on WhatsApp and we will advise honestly.</p></details>
+<details><summary>How much does it cost, and what is included?<span class="plus">+</span></summary><p class="ans">Ask us on WhatsApp at +20 121 030 1026 with your date and number of people — we reply with the current price and exactly what is included.</p></details>
+<details><summary>Where do we meet?<span class="plus">+</span></summary><p class="ans">Fah-dive is in Hurghada, Red Sea, Egypt. We confirm your exact meeting point on WhatsApp when you book.</p></details>
+<details><summary>What should we bring?<span class="plus">+</span></summary><p class="ans">Swimsuit, towel, reef-safe sunscreen, hat, sunglasses and a water bottle. Ask us on WhatsApp about anything else you are unsure of.</p></details></div></section>
+
+    <section class="tp-sec"><h2 class="anton">More sea <span class="hl">trips</span></h2>
+      <div class="other-trips"><a class="other-card aqua" href="#trip/dolphin-house">
+          <img src="assets/img-95c2c4eeed.webp" alt="A pod of wild dolphins swimming in clear turquoise sea" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Dolphin House Snorkeling Day</h3><p>A full boat day to the dolphins' home reef — snorkel over coral gardens and hope to meet wild dolphins in their own sea.</p><span class="go">See full trip page →</span></div></a>
+<a class="other-card banana" href="#trip/private-speedboat">
+          <img src="assets/img-93f41fdb29.webp" alt="Speedboats carving white wakes through turquoise Red Sea water near Hurghada" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Private Speedboat Red Sea Escape</h3><p>Your boat, your people, your Red Sea. Fly over turquoise water and stop where the sea looks best that day.</p><span class="go">See full trip page →</span></div></a></div></section>
+  </div>
+</article>
+
+<article class="trip-page" id="page-private-speedboat" data-title="Private Speedboat Red Sea Escape — Fah-dive Hurghada" data-wa="https://wa.me/201210301026?text=Hello%20Fah-dive%21%20I%20want%20the%20Private%20Speedboat%20Red%20Sea%20Escape.%20What%20is%20the%20price%3F" data-wa-label="Ask price on WhatsApp →" aria-label="Private Speedboat Red Sea Escape">
+  <div class="tp-hero">
+    <div class="media">
+      <img class="poster" src="assets/img-93f41fdb29.webp" alt="Speedboats carving white wakes through turquoise Red Sea water near Hurghada">
+      <video data-trip-video data-src="assets/hero.mp4" poster="assets/img-93f41fdb29.webp" muted loop playsinline preload="none" aria-label="Underwater video of divers and reef fish in clear blue sea"></video>
+      <div class="shade"></div>
+      <a class="back-btn" href="#trips">← All sea trips</a>
+      <div class="cap"><div class="wrap">
+        <span class="tp-kicker">Sea trip 03 · Private boat</span>
+        <h1 class="anton">Private Speedboat Red Sea Escape</h1>
+        <p class="tp-sub">Your boat, your people, your Red Sea. Fly over turquoise water and stop where the sea looks best that day.</p>
+      </div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="tp-facts reveal">
+      <p class="fact"><b>Where</b>Hurghada · Red Sea · Egypt</p>
+      <p class="fact hot"><b>Price</b>Ask on WhatsApp</p>
+      <p class="fact"><b>Booking</b>WhatsApp +20 121 030 1026</p>
+      <p class="fact"><b>Full details</b>Ask us — date + people</p>
+    </div>
+
+    <section class="tp-sec reveal"><h2 class="anton">About this <span class="hl">trip</span></h2>
+      <p class="lead">No group, no schedule but yours. A private speedboat from Hurghada means the day bends around you: fast runs over turquoise water, swim stops where the sea looks best, and time that belongs only to your people. Tell us what your perfect Red Sea day looks like on WhatsApp, and we shape the escape around it.</p></section>
+
+    <section class="tp-sec"><h2 class="anton">Photos <span class="hl2">&amp; video</span></h2>
+      <div class="gallery"><figure><button type="button" data-lightbox data-src="assets/img-93f41fdb29.webp" data-cap="Fly over the blue" aria-label="Open photo: Fly over the blue"><img src="assets/img-93f41fdb29.webp" alt="Speedboats with white wakes on turquoise sea" loading="lazy"></button><figcaption>Fly over the blue</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-d9e9d1055f.webp" data-cap="Clear-water cruising" aria-label="Open photo: Clear-water cruising"><img src="assets/img-d9e9d1055f.webp" alt="A speedboat cruising over clear turquoise shallows" loading="lazy"></button><figcaption>Clear-water cruising</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-14a975da66.webp" data-cap="Your people, your boat" aria-label="Open photo: Your people, your boat"><img src="assets/img-14a975da66.webp" alt="A private speedboat with guests on the Red Sea" loading="lazy"></button><figcaption>Your people, your boat</figcaption></figure><figure><button type="button" data-lightbox data-src="assets/img-964049c318.webp" data-cap="Swim-stop world" aria-label="Open photo: Swim-stop world"><img src="assets/img-964049c318.webp" alt="Divers swimming over a coral reef in clear blue water" loading="lazy"></button><figcaption>Swim-stop world</figcaption></figure><figure><video data-trip-video data-src="assets/hero.mp4" poster="assets/img-93f41fdb29.webp" muted loop playsinline preload="none" aria-label="Underwater sea video"></video><figcaption>▶ Into the blue</figcaption></figure></div>
+      <p class="stock-note" style="text-align:left">Free stock photos &amp; video for now — Fah-dive's own sea footage is coming soon. Tap a photo to see it big.</p>
+    </section>
+
+    <section class="tp-sec"><h2 class="anton">Your day, <span class="hl">step by step</span></h2>
+      <div class="day-steps"><div class="day-step reveal"><p class="n">1</p><div><h3 class="anton">Tell us your day</h3><p>Message us on WhatsApp: your date, how many people, and what you dream of — swimming, snorkeling, island views, or all of it.</p></div></div>
+<div class="day-step reveal"><p class="n">2</p><div><h3 class="anton">Meet & board</h3><p>Meet us at the confirmed point in Hurghada and step aboard your private speedboat.</p></div></div>
+<div class="day-step reveal"><p class="n">3</p><div><h3 class="anton">Fly over turquoise</h3><p>Feel the Red Sea open up — fast, bright and endless, with the coast sliding by.</p></div></div>
+<div class="day-step reveal"><p class="n">4</p><div><h3 class="anton">Stop where it's best</h3><p>Swim and snorkel stops chosen for the sea that day. The route is flexible; ask us on WhatsApp what is possible.</p></div></div>
+<div class="day-step reveal"><p class="n">5</p><div><h3 class="anton">Your pace, always</h3><p>Linger longer where you love it. It is your boat and your day — no rushing to someone else's timetable.</p></div></div>
+<div class="day-step reveal"><p class="n">6</p><div><h3 class="anton">Cruise home</h3><p>Head back to Hurghada with wind in your hair and the whole sea behind you.</p></div></div></div></section>
+
+    <section class="tp-sec"><div class="two-col">
+      <div class="info-card aqua reveal"><h3 class="anton">Who it is for</h3><ul><li>Couples who want the sea to themselves</li>
+<li>Families and friends celebrating something</li>
+<li>Photographers chasing turquoise light</li>
+<li>Anyone who hates group schedules</li></ul></div>
+      <div class="info-card banana reveal"><h3 class="anton">What to bring</h3><ul><li>Swimsuit & towel</li>
+<li>Reef-safe sunscreen, hat & sunglasses</li>
+<li>Water bottle</li>
+<li>Phone or camera in a dry pouch if you have one</li>
+<li>Tell us on WhatsApp if you need anything else</li></ul></div>
+    </div></section>
+
+    <div class="safety-band reveal"><h2 class="anton">Safety &amp; the sea</h2><p>On a speedboat: listen to the briefing, stay seated while we move fast, and hold on — the fun is in the speed, safely. In the water: never touch coral and keep a respectful distance from marine life. Tell us your swimming level and any medical conditions on WhatsApp before the day. Weather and sea conditions can change the route — safety always comes first.</p></div>
+
+    <section class="tp-sec"><h2 class="anton">Questions<span class="hl2">?</span></h2>
+      <div class="faq reveal"><details><summary>Can we choose where we go?<span class="plus">+</span></summary><p class="ans">Tell us what you dream of on WhatsApp and we shape the day around it, depending on the sea and conditions that day. Ask us what is possible for your date.</p></details>
+<details><summary>How much does it cost, and what is included?<span class="plus">+</span></summary><p class="ans">Ask us on WhatsApp at +20 121 030 1026 with your date and number of people — we reply with the current price and exactly what is included.</p></details>
+<details><summary>Where do we meet?<span class="plus">+</span></summary><p class="ans">Fah-dive is in Hurghada, Red Sea, Egypt. We confirm your exact meeting point on WhatsApp when you book.</p></details>
+<details><summary>Is it good for beginners?<span class="plus">+</span></summary><p class="ans">Yes — swim and snorkel stops are at your pace. Tell us your swimming level on WhatsApp so we can plan the right stops for you.</p></details></div></section>
+
+    <section class="tp-sec"><h2 class="anton">More sea <span class="hl">trips</span></h2>
+      <div class="other-trips"><a class="other-card aqua" href="#trip/dolphin-house">
+          <img src="assets/img-95c2c4eeed.webp" alt="A pod of wild dolphins swimming in clear turquoise sea" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Dolphin House Snorkeling Day</h3><p>A full boat day to the dolphins' home reef — snorkel over coral gardens and hope to meet wild dolphins in their own sea.</p><span class="go">See full trip page →</span></div></a>
+<a class="other-card reef" href="#trip/orange-bay">
+          <img src="assets/img-b16a28c014.webp" alt="Orange Bay on Giftun Island — white sand and turquoise water in Hurghada" loading="lazy">
+          <div class="oc-body"><h3 class="anton">Orange Bay · Giftun Island Beach Day</h3><p>White sand, water so clear it looks unreal, and a lazy beach day on Giftun Island — Hurghada's famous island escape.</p><span class="go">See full trip page →</span></div></a></div></section>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-mega anton">Fah<em>-dive</em></p>
+    <div class="foot-row">
+      <a class="btn ink" href="https://wa.me/201210301026?text=Hello%20Fah-dive!" target="_blank" rel="noopener">WhatsApp +20 121 030 1026</a>
+      <a class="btn white" href="#courses">Dive courses</a>
+      <a class="btn white" href="#trips">Sea trips</a>
+    </div>
+    <div class="foot-socials" role="group" aria-label="Fah-dive social media"><a class="wa" href="https://wa.me/201210301026?text=Hello%20Fah-dive!" aria-label="Fah-dive on WhatsApp" title="Fah-dive on WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg><span>+20 121 030 1026</span></a><a class="ig" href="#" aria-label="Instagram — link coming soon" title="Instagram — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a class="fb" href="#" aria-label="Facebook — link coming soon" title="Facebook — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.5 21v-7h2.6l.5-3.2h-3.1V8.6c0-.9.3-1.6 1.7-1.6h1.5V4.1c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.8H8.8V14h2.7v7h3Z"/></svg><span>Facebook</span></a><a class="tt" href="#" aria-label="TikTok — link coming soon" title="TikTok — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.7 4.1 3.9v3c-1.6 0-3-.5-4.1-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-2.9.8-2.9 2.4 0 1.4 1.1 2.5 2.5 2.5 1.5 0 2.6-1.1 2.6-2.9V3h3.2Z"/></svg><span>TikTok</span></a><a class="yt" href="#" aria-label="YouTube — link coming soon" title="YouTube — link coming soon" data-soon="1"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.9C18.2 5 12 5 12 5s-6.2 0-7.8.3A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.9C5.8 19 12 19 12 19s6.2 0 7.8-.3a2.6 2.6 0 0 0 1.8-1.9A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8ZM10 15.2V8.8L15.5 12 10 15.2Z"/></svg><span>YouTube</span></a></div>
+    <p class="social-note" id="socialNote">Social links coming soon — Fah-dive handles will be added here.</p>
+    <p class="foot-meta">
+      <span class="langs-foot">EN · DE · FR · IT · ES · NL · PL · RU</span><br>
+      Fah-dive — Hurghada, Red Sea, Egypt · PADI &amp; SDI diving courses and sea trips
+    </p>
+    <p class="stock-note">Preview design — photos &amp; video are free stock for now; Fah-dive's own sea footage is coming soon.</p>
+  </div>
+</footer>
+
+<div class="stickybar">
+  <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20to%20book%20in%20Hurghada." target="_blank" rel="noopener">Book on WhatsApp</a>
+</div>
+
+
+<button type="button" class="sound-btn" id="soundBtn" aria-pressed="false" aria-label="Turn underwater sea sound on or off">
+  <span class="bubbles" aria-hidden="true"><i></i><i></i><i></i></span><span id="soundLabel">Sea sound</span>
+</button>
+<div class="trip-sticky"><a class="btn reef" id="tripStickyBtn" href="https://wa.me/201210301026" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img id="lbImg" src="assets/img-964049c318.webp" alt="">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Close photo">×</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* marquee content (duplicated for the loop) */
+  var words = ["Hurghada","Red Sea","PADI","SDI","Sea Trips","Dive Courses","Learn to breathe underwater"];
+  var half = words.map(function(w){ return "<span>" + w + " <b>✦</b></span>"; }).join("");
+  document.getElementById("marqueeTrack").innerHTML = half + half;
+
+  /* language preview: slogan + key lines */
+  var L = {
+    en:{s:["Learn to","breathe","underwater"],cta:"Book on WhatsApp"},
+    de:{s:["Lerne unter","Wasser zu","atmen"],cta:"Per WhatsApp buchen"},
+    fr:{s:["Apprends à","respirer sous","l'eau"],cta:"Réserver sur WhatsApp"},
+    it:{s:["Impara a","respirare","sott'acqua"],cta:"Prenota su WhatsApp"},
+    es:{s:["Aprende a","respirar bajo","el agua"],cta:"Reserva por WhatsApp"},
+    nl:{s:["Leer ademen","onder","water"],cta:"Boek via WhatsApp"},
+    pl:{s:["Naucz się","oddychać pod","wodą"],cta:"Rezerwuj przez WhatsApp"},
+    ru:{s:["Научись","дышать под","водой"],cta:"Забронировать в WhatsApp"}
+  };
+  var sloganWords = document.querySelectorAll("#slogan .word");
+  document.querySelectorAll(".langs button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll(".langs button").forEach(function(b){ b.classList.remove("on"); });
+      btn.classList.add("on");
+      var t = L[btn.dataset.lang]; if(!t) return;
+      sloganWords.forEach(function(w,i){
+        w.textContent = t.s[i];
+        if(!reduced){ w.style.animation = "none"; void w.offsetWidth; w.style.animation = ""; }
+      });
+      document.getElementById("ctaBook").textContent = t.cta;
+      document.documentElement.lang = btn.dataset.lang;
+    });
+  });
+
+  /* scroll reveals with stagger inside groups */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        io.unobserve(e.target);
+        if(!reduced && e.target.animate){
+          e.target.animate(
+            [{opacity:0, transform:"translateY(34px)"},{opacity:1, transform:"translateY(0)"}],
+            {duration:820, delay:(+e.target.dataset.d || 0), easing:"cubic-bezier(.22,1,.36,1)", fill:"backwards", composite:"add"});
+        }
+      }
+    });
+  }, {threshold:.08, rootMargin:"0px 0px 12% 0px"});
+  document.querySelectorAll(".reveal").forEach(function(el,i){
+    el.dataset.d = (i % 3) * 90;
+    io.observe(el);
+  });
+
+  /* hero video: play only when visible, never under reduced motion / data saver */
+  var video = document.getElementById("heroVideo");
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if(reduced || saveData){ video.removeAttribute("src"); video.load(); }
+  else{
+    video.addEventListener("canplay", function(){ video.classList.add("playing"); });
+    new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ var p = video.play(); if(p) p.catch(function(){}); }
+        else video.pause();
+      });
+    }, {threshold:.25}).observe(video);
+  }
+
+  /* parallax: arch video drift + reef band */
+  if(!reduced){
+    var band = document.getElementById("bandImg"), ticking = false;
+    function parallax(){
+      ticking = false;
+      var y = window.scrollY;
+      if(video) video.style.transform = "translateY(" + Math.min(y * .06, 46) + "px)";
+      var r = band.parentElement.getBoundingClientRect();
+      if(r.bottom > 0 && r.top < window.innerHeight){
+        var p = (window.innerHeight - r.top) / (window.innerHeight + r.height);
+        band.style.transform = "translateY(" + ((p - .5) * 70) + "px)";
+      }
+    }
+    window.addEventListener("scroll", function(){
+      if(!ticking){ ticking = true; requestAnimationFrame(parallax); }
+    }, {passive:true});
+    parallax();
+  }
+
+  /* trips rail dots */
+  var rail = document.getElementById("tripRail");
+  var cards = rail.children, dotsBox = document.getElementById("railDots");
+  for(var i = 0; i < cards.length; i++){
+    (function(idx){
+      var b = document.createElement("button");
+      b.type = "button"; b.setAttribute("aria-label", "Show trip " + (idx + 1));
+      b.innerHTML = "<i></i>";
+      b.addEventListener("click", function(){
+        cards[idx].scrollIntoView({behavior: reduced ? "auto" : "smooth", inline:"center", block:"nearest"});
+      });
+      dotsBox.appendChild(b);
+    })(i);
+  }
+  function syncDots(){
+    var mid = rail.scrollLeft + rail.clientWidth / 2, best = 0, bd = 1e9;
+    for(var j = 0; j < cards.length; j++){
+      var c = cards[j].offsetLeft + cards[j].offsetWidth / 2, d = Math.abs(c - mid);
+      if(d < bd){ bd = d; best = j; }
+    }
+    Array.prototype.forEach.call(dotsBox.children, function(b,k){ b.classList.toggle("on", k === best); });
+  }
+  rail.addEventListener("scroll", function(){ requestAnimationFrame(syncDots); }, {passive:true});
+  syncDots();
+
+  /* ---------- social links coming soon ---------- */
+  var socialNote = document.getElementById("socialNote");
+  document.querySelectorAll("a[data-soon]").forEach(function(a){
+    a.addEventListener("click", function(ev){
+      ev.preventDefault();
+      var toast = document.createElement("div");
+      toast.className = "chip banana";
+      toast.textContent = a.getAttribute("aria-label").replace(" — link coming soon","") + " link coming soon";
+      toast.style.cssText = "position:fixed;left:50%;bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%) rotate(-1.5deg);z-index:90;white-space:nowrap";
+      document.body.appendChild(toast);
+      if(!reduced && toast.animate){ toast.animate([{opacity:0,transform:"translateX(-50%) translateY(16px) rotate(-4deg)"},{opacity:1,transform:"translateX(-50%) translateY(0) rotate(-1.5deg)"}],{duration:420,easing:"cubic-bezier(.34,1.56,.64,1)"}); }
+      setTimeout(function(){ toast.remove(); }, 2400);
+      if(socialNote){ socialNote.classList.remove("pulse"); void socialNote.offsetWidth; socialNote.classList.add("pulse"); }
+    });
+  });
+
+  /* ---------- trip detail pages (hash routing) ---------- */
+  var homeTitle = document.title;
+  var tripStickyBtn = document.getElementById("tripStickyBtn");
+  var tripVideoIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      var v = e.target;
+      if(e.isIntersecting && !reduced && !saveData){ var pr = v.play(); if(pr) pr.catch(function(){}); }
+      else v.pause();
+    });
+  }, {threshold:.2});
+  document.querySelectorAll("video[data-trip-video]").forEach(function(v){
+    v.addEventListener("canplay", function(){ v.classList.add("playing"); });
+    tripVideoIO.observe(v);
+  });
+  function showTrip(slug){
+    var page = document.getElementById("page-" + slug);
+    if(!page) return false;
+    document.querySelectorAll(".trip-page").forEach(function(pg){ pg.classList.toggle("active", pg === page); });
+    document.body.classList.add("on-trip");
+    document.title = page.dataset.title || homeTitle;
+    tripStickyBtn.href = page.dataset.wa;
+    tripStickyBtn.textContent = page.dataset.waLabel;
+    page.querySelectorAll("video[data-trip-video]").forEach(function(v){
+      if(!v.getAttribute("src") && !reduced && !saveData){ v.src = v.dataset.src; v.load(); }
+    });
+    window.scrollTo(0, 0);
+    return true;
+  }
+  function showHome(anchor){
+    document.body.classList.remove("on-trip");
+    document.querySelectorAll(".trip-page").forEach(function(pg){ pg.classList.remove("active"); });
+    document.querySelectorAll("video[data-trip-video]").forEach(function(v){ v.pause(); });
+    document.title = homeTitle;
+    if(anchor){
+      var el = document.getElementById(anchor);
+      if(el){ el.scrollIntoView({behavior: reduced ? "auto" : "smooth"}); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+  function route(initial){
+    var h = window.location.hash || "";
+    var m = h.match(/^#trip\/([\w-]+)$/);
+    var apply = function(){
+      if(m && showTrip(m[1])) return;
+      showHome(h.length > 1 && h !== "#top" ? h.slice(1) : null);
+    };
+    if(!initial && !reduced && document.startViewTransition){ document.startViewTransition(apply); }
+    else apply();
+  }
+  window.addEventListener("hashchange", function(){ route(false); });
+  route(true);
+
+  /* ---------- gallery lightbox ---------- */
+  var lb = document.getElementById("lightbox"), lbImg = document.getElementById("lbImg"), lbCap = document.getElementById("lbCap");
+  var lbItems = [], lbIdx = 0;
+  function lbShow(i){
+    lbIdx = (i + lbItems.length) % lbItems.length;
+    lbImg.src = lbItems[lbIdx].dataset.src;
+    lbImg.alt = lbItems[lbIdx].querySelector("img").alt;
+    lbCap.textContent = lbItems[lbIdx].dataset.cap + "  ·  " + (lbIdx + 1) + " / " + lbItems.length;
+  }
+  document.querySelectorAll("[data-lightbox]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      lbItems = Array.prototype.slice.call(btn.closest(".gallery").querySelectorAll("[data-lightbox]"));
+      lbShow(lbItems.indexOf(btn));
+      lb.classList.add("open");
+      document.getElementById("lbClose").focus();
+    });
+  });
+  function lbClose(){ lb.classList.remove("open"); lbImg.src = "assets/img-964049c318.webp"; }
+  document.getElementById("lbClose").addEventListener("click", lbClose);
+  document.getElementById("lbPrev").addEventListener("click", function(){ lbShow(lbIdx - 1); });
+  document.getElementById("lbNext").addEventListener("click", function(){ lbShow(lbIdx + 1); });
+  lb.addEventListener("click", function(e){ if(e.target === lb) lbClose(); });
+  document.addEventListener("keydown", function(e){
+    if(!lb.classList.contains("open")) return;
+    if(e.key === "Escape") lbClose();
+    if(e.key === "ArrowLeft") lbShow(lbIdx - 1);
+    if(e.key === "ArrowRight") lbShow(lbIdx + 1);
+  });
+
+  /* ---------- underwater background sound (WebAudio, no audio file) ---------- */
+  var soundBtn = document.getElementById("soundBtn"), soundLabel = document.getElementById("soundLabel");
+  var actx = null, master = null, soundOn = false, userOff = false, bubbleTimer = null;
+  function buildAudio(){
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if(!AC) return false;
+    actx = new AC();
+    master = actx.createGain(); master.gain.value = 0;
+    var comp = actx.createDynamicsCompressor();
+    master.connect(comp); comp.connect(actx.destination);
+    /* gentle water wash: looping filtered noise with slow swells */
+    var len = actx.sampleRate * 4, buf = actx.createBuffer(1, len, actx.sampleRate), d = buf.getChannelData(0), last = 0;
+    for(var i = 0; i < len; i++){ var w = Math.random() * 2 - 1; last = (last + .02 * w) / 1.02; d[i] = last * 3.2; }
+    var noise = actx.createBufferSource(); noise.buffer = buf; noise.loop = true;
+    var lp = actx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 420; lp.Q.value = .6;
+    var washGain = actx.createGain(); washGain.gain.value = .55;
+    noise.connect(lp); lp.connect(washGain); washGain.connect(master); noise.start();
+    var lfo = actx.createOscillator(); lfo.frequency.value = .07;
+    var lfoGain = actx.createGain(); lfoGain.gain.value = .22;
+    lfo.connect(lfoGain); lfoGain.connect(washGain.gain); lfo.start();
+    var lfo2 = actx.createOscillator(); lfo2.frequency.value = .045;
+    var lfo2Gain = actx.createGain(); lfo2Gain.gain.value = 130;
+    lfo2.connect(lfo2Gain); lfo2Gain.connect(lp.frequency); lfo2.start();
+    /* soft deep hum, very low */
+    var hum = actx.createOscillator(); hum.type = "sine"; hum.frequency.value = 58;
+    var humGain = actx.createGain(); humGain.gain.value = .035;
+    hum.connect(humGain); humGain.connect(master); hum.start();
+    return true;
+  }
+  function bubble(){
+    if(!soundOn || !actx) return;
+    var t = actx.currentTime, osc = actx.createOscillator(), g = actx.createGain(), f = actx.createBiquadFilter();
+    var start = 320 + Math.random() * 380;
+    osc.type = "sine";
+    osc.frequency.setValueAtTime(start, t);
+    osc.frequency.exponentialRampToValueAtTime(start * (1.7 + Math.random() * .7), t + .16);
+    f.type = "lowpass"; f.frequency.value = 1400;
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(.05 + Math.random() * .045, t + .03);
+    g.gain.exponentialRampToValueAtTime(.0001, t + .22);
+    osc.connect(f); f.connect(g); g.connect(master);
+    osc.start(t); osc.stop(t + .26);
+    bubbleTimer = setTimeout(bubble, 900 + Math.random() * 2600);
+  }
+  function setSound(on){
+    if(on){
+      if(!actx && !buildAudio()) return;
+      actx.resume();
+      master.gain.cancelScheduledValues(actx.currentTime);
+      master.gain.setTargetAtTime(.16, actx.currentTime, 1.1);
+      soundOn = true; userOff = false;
+      clearTimeout(bubbleTimer); bubbleTimer = setTimeout(bubble, 600);
+    } else {
+      soundOn = false; userOff = true;
+      clearTimeout(bubbleTimer);
+      if(actx && master){
+        master.gain.setTargetAtTime(0, actx.currentTime, .35);
+        setTimeout(function(){ if(!soundOn && actx) actx.suspend(); }, 900);
+      }
+    }
+    soundBtn.classList.toggle("on", soundOn);
+    soundBtn.setAttribute("aria-pressed", soundOn ? "true" : "false");
+    soundLabel.textContent = soundOn ? "Sound on" : "Sea sound";
+  }
+  soundBtn.addEventListener("click", function(){ setSound(!soundOn); });
+  if(!reduced){
+    document.addEventListener("pointerdown", function firstTap(e){
+      if(e.target.closest && e.target.closest("#soundBtn")) return;
+      document.removeEventListener("pointerdown", firstTap);
+      if(!soundOn && !userOff) setSound(true);
+    });
+  }
+  document.addEventListener("visibilitychange", function(){
+    if(!actx) return;
+    if(document.hidden && soundOn) actx.suspend();
+    else if(!document.hidden && soundOn) actx.resume();
+  });
+})();
+</script>
+</body>
+</html>
