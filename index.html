@@ -301,6 +301,71 @@ body.on-trip .stickybar{display:none}
 .lightbox .lb-next{right:14px;top:50%;transform:translateY(-50%)}
 .lightbox .lb-cap{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:var(--paper);font-weight:700}
 
+
+/* ---------- polish pass 2026-12-23: hero text left / video right, mixed ---------- */
+.hero{padding:46px 0 0;background:
+  radial-gradient(560px 380px at 88% 8%,rgba(0,168,181,.20),transparent 65%),
+  radial-gradient(480px 340px at 4% 30%,rgba(255,210,63,.28),transparent 65%),
+  var(--paper)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);align-items:center}
+.hero-copy{position:relative;z-index:5;padding:18px 0 54px}
+.hero-kicker{justify-content:flex-start;margin-bottom:16px}
+.hero h1{text-align:left;font-size:clamp(60px,8.4vw,134px)}
+.hero h1 .l1 .word{white-space:nowrap}
+.hero h1 .line{overflow:visible}
+.hero h1 .l3 .word{white-space:nowrap}
+/* hollow word: empty inside, sea (video poster) shows through the letters */
+.hero h1 .l2 .word{
+  color:transparent;
+  background-image:linear-gradient(100deg,rgba(0,168,181,.25),rgba(255,255,255,0) 45%,rgba(255,143,163,.35)),url("assets/img-964049c318.webp");
+  background-size:220% 220%,190% auto;
+  background-position:0% 40%,50% 38%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-stroke:2.5px var(--ink);
+  animation:wordin 1s var(--ease) .14s both,seaInLetters 16s ease-in-out 1.2s infinite alternate;
+}
+@keyframes seaInLetters{from{background-position:0% 40%,18% 30%}to{background-position:100% 60%,82% 62%}}
+.arch-zone{justify-content:flex-end;margin:0 0 0 -110px;z-index:2}
+.arch{width:min(480px,40vw)}
+.sticker.s1{left:-48px;top:auto;bottom:11%}
+.sticker.s2{right:-4px;top:7%}
+.sticker.s3{right:14px;bottom:6%}
+.hero-sub{margin:30px 0 0;text-align:left;max-width:560px}
+.hero-cta{justify-content:flex-start;margin:28px 0 0}
+/* polish: focus, rhythm, hovers, footer, sticky */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid var(--aqua);outline-offset:3px;border-radius:10px}
+section{padding:84px 0 14px}
+.sec-head{margin-bottom:20px}
+.chip{transition:transform .35s var(--spring)}
+.chip:hover{transform:translateY(-2px) rotate(-1.5deg)}
+.marquee{margin-top:6px}
+.marquee-track{animation-duration:30s;will-change:transform}
+.trip,.course,.step,.info-card,.day-step{will-change:transform}
+.btn{transition:transform .35s var(--spring),box-shadow .35s var(--spring),filter .25s}
+.btn:hover{filter:brightness(1.04)}
+.foot-mega{letter-spacing:.005em;text-shadow:5px 5px 0 rgba(16,42,51,.18)}
+.stickybar a{box-shadow:5px 6px 0 var(--ink)}
+@media(max-width:899px){
+  .hero{padding-top:30px}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-copy{display:contents}
+  .hero-kicker{order:1}
+  .hero h1{order:2;position:relative;z-index:5;font-size:clamp(44px,12.1vw,70px)}
+  .arch-zone{order:3}
+  .hero-sub{order:4}
+  .hero-cta{order:5}
+  .hero h1 .l2 .word{-webkit-text-stroke-width:2px}
+  .arch-zone{justify-content:flex-end;margin:-52px -6px 0 0}
+  .arch{width:min(330px,80vw)}
+  .sticker{font-size:13px;padding:10px 12px}
+  .sticker.s1{left:0;top:12%;width:96px;height:96px;font-size:12.5px}
+  .sticker.s2{right:2px;top:15%}
+  .sticker.s3{right:8px;bottom:5%}
+  .hero-sub{margin-top:26px}
+  .hero-cta{margin:24px 0 40px}
+  section{padding:64px 0 10px}
+}
+
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   
@@ -327,7 +392,8 @@ body.on-trip .stickybar{display:none}
 
   <!-- HERO -->
   <div class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+     <div class="hero-copy">
       <p class="hero-kicker">
         <span class="chip aqua">Hurghada · Red Sea · Egypt</span>
         <span class="chip banana">PADI + SDI</span>
@@ -337,6 +403,14 @@ body.on-trip .stickybar{display:none}
         <span class="line l2"><span class="word">breathe</span></span>
         <span class="line l3"><span class="word">underwater</span></span>
       </h1>
+      <p class="hero-sub" id="heroSub">Fah-dive is your diving school in <strong>Hurghada, Red Sea, Egypt</strong> — PADI &amp; SDI courses from your very first breath underwater to Divemaster, plus unforgettable sea trips. Prices? Just ask us.</p>
+      <div class="hero-cta">
+        <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20to%20book%20a%20dive%20in%20Hurghada." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
+          <span id="ctaBook">Book on WhatsApp</span></a>
+        <a class="btn white" href="#trips">See the sea trips ↓</a>
+      </div>
+     </div>
       <div class="arch-zone">
         <div class="sticker s1">Beginners welcome</div>
         <div class="sticker s2">5 dive courses</div>
@@ -345,13 +419,6 @@ body.on-trip .stickybar{display:none}
           <img src="assets/img-964049c318.webp" alt="Divers swimming over a coral reef in clear blue water" width="960" height="540">
           <video id="heroVideo" src="assets/hero.mp4" poster="assets/img-964049c318.webp" muted loop playsinline preload="metadata" aria-label="Underwater video of divers and reef fish in clear blue sea"></video>
         </div>
-      </div>
-      <p class="hero-sub" id="heroSub">Fah-dive is your diving school in <strong>Hurghada, Red Sea, Egypt</strong> — PADI &amp; SDI courses from your very first breath underwater to Divemaster, plus unforgettable sea trips. Prices? Just ask us.</p>
-      <div class="hero-cta">
-        <a class="btn reef" href="https://wa.me/201210301026?text=Hello%20Fah-dive!%20I%20want%20to%20book%20a%20dive%20in%20Hurghada." target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3Z"/></svg>
-          <span id="ctaBook">Book on WhatsApp</span></a>
-        <a class="btn white" href="#trips">See the sea trips ↓</a>
       </div>
     </div>
     <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack"></div></div>
