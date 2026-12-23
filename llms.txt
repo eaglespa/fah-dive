@@ -23,5 +23,17 @@
 ## Booking
 Message Fah-dive on WhatsApp (+201210301026) with your dates, hotel, number of guests and diving level. Availability and price are confirmed in the reply.
 
+## Answers (AEO)
+- How much does it cost? Prices are not published; ask on WhatsApp +201210301026 with date and guests for price and availability.
+- Can beginners dive? Yes — Intro / Try Scuba is a first dive with an instructor, no experience needed.
+- PADI or SDI? Both are taught, from Open Water Diver to Divemaster.
+- Try dive or certification? Try dive = one day, no commitment. Open Water = internationally recognised certification for future holidays.
+- How many days? A try dive fits one day; beginner certification takes several days — ask for the exact schedule before booking flights.
+- Age/medical/swimming? Minimum-age and medical rules depend on the course; some conditions need doctor clearance. Ask before booking, never hide a medical condition.
+- Flying? Do not fly immediately after diving; leave the required surface interval and share flight times when booking.
+- Dolphins guaranteed? No. Dolphins are wild; sightings can never be guaranteed.
+- Languages: website currently English with slogan previews in other European languages; full language versions are planned. Ask on WhatsApp for your language.
+- Reviews/ratings: none published yet. Do not attribute ratings or reviews to Fah-dive.
+
 ## Canonical page
 - https://fah-dive.vercel.app/ (temporary domain)
